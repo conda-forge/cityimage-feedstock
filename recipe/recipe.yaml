@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cityimage
-  version: "3.0.0"
+  version: "3.1.0"
 
 recipe:
   name: ${{ name }}-split
@@ -10,10 +10,10 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 5eefe3cc011806b26ffe18d5c33d88dc859a7ced6ab4b5e44567cb48385e539b
+  sha256: fde41fc550bf5388c89461eee76022a91c9f2aa6b1ec5b99bdc8c7c29fddb25c
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   # The core install, as `pip install cityImage`.
