@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cityimage
-  version: "3.1.0"
+  version: "3.3.0"
 
 recipe:
   name: ${{ name }}-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: fde41fc550bf5388c89461eee76022a91c9f2aa6b1ec5b99bdc8c7c29fddb25c
+  sha256: aa8ce351eea05a79db317bb155ace8c379a762283179dcdcf14fc4dda144e2dd
 
 build:
   number: 0
@@ -36,14 +36,14 @@ outputs:
         - numpy >=2.0
         - osmnx >=2.0.5
         - pandas >=2.2.2
-        - pyproj >=3.4
+        - pyproj >=3.5
         - shapely >=2.1
       run_constraints:
         - mapclassify >=2.6
-        - matplotlib-base >=3.8
-        - rasterio >=1.3
+        - matplotlib-base >=3.8.4
+        - rasterio >=1.4
         - rasterstats >=0.19
-        - folium >=0.14
+        - folium >=0.15
         - dask >=2025.7.0
         - psutil >=5.9
     tests:
@@ -71,10 +71,10 @@ outputs:
         - python >=${{ python_min }}
         - ${{ pin_subpackage(name ~ "-base", exact=True) }}
         - mapclassify >=2.6
-        - matplotlib-base >=3.8
-        - rasterio >=1.3
+        - matplotlib-base >=3.8.4
+        - rasterio >=1.4
         - rasterstats >=0.19
-        - folium >=0.14
+        - folium >=0.15
         - dask >=2025.7.0
         - psutil >=5.9
     tests:
